@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manoj Bonthu — AI/ML Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- CONTACT MODAL -->
+<div class="modal-overlay" id="contactModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-label">// Resume</div>
+    <div class="modal-title">My Resume</div>
+    <p class="modal-sub">Choose an option to view or download my resume</p>
+    <div style="display: flex; gap: 1rem; flex-direction: column;">
+      <button class="modal-send" style="background: var(--accent2);" onclick="viewResume()">👁 View PDF</button>
+      <button class="modal-send" style="background: var(--accent);" onclick="downloadResume()">⬇ Download PDF</button>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="logo-text">Manoj Bonthu</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section>
+  <div class="hero">
+    <div class="hero-label">// AI/ML Engineer · Hyderabad, India</div>
+    <h1 class="hero-name">
+      Manoj<br>
+      <span class="line2">Bonthu</span>
+    </h1>
+    <p class="hero-desc">
+      Building <strong>intelligent systems</strong> at the intersection of machine learning, generative AI, and production engineering. From RAG pipelines to computer vision — I ship AI that works in the real world.
+    </p>
+    <div class="hero-cta">
+      <button onclick="openResumeModal()" class="btn btn-primary">↗ Resume</button>
+      <a href="https://github.com/Manojbonthu" target="_blank" class="btn btn-outline">⌥ GitHub</a>
+      <a href="https://www.linkedin.com/in/manoj-bonthu-/" target="_blank" class="btn btn-outline">LinkedIn</a>
+    </div>
+    <div class="hero-scroll">Scroll to explore</div>
+
+    
+    <!-- FLOATING MESSAGE BOX -->
+    <div class="floating-message-box">
+      <div class="floating-box-header">Quick Message</div>
+      <form id="heroMessageForm" class="floating-box-form">
+        <textarea name="message" id="heroMessage" placeholder="Type your message..." required></textarea>
+        <button type="submit" class="floating-box-send">Send</button>
+      </form>
+    </div>
+    
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Projects</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">20+</div>
+        <div class="stat-label">Case Studies</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">ML</div>
+        <div class="stat-label">Models Built</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about">
+    <div class="reveal">
+      <div class="section-label">// 01 About</div>
+      <h2 class="section-title">Who I am &amp; what I build</h2>
+      <div class="contact-grid">
+        <a href="mailto:bonthumanoj999@gmail.com" class="contact-item">
+          <span class="contact-icon">✉</span> bonthumanoj999@gmail.com
+        </a>
+        <a href="tel:+919553734629" class="contact-item">
+          <span class="contact-icon">✆</span> +91 9553734629
+        </a>
+        <a href="https://github.com/Manojbonthu" target="_blank" class="contact-item">
+          <span class="contact-icon">⌥</span> github.com/Manojbonthu
+        </a>
+        <a href="https://www.linkedin.com/in/manoj-bonthu-/" target="_blank" class="contact-item">
+          <span class="contact-icon">in</span> linkedin.com/in/manoj-bonthu-
+        </a>
+        <a href="#" class="contact-item">
+          <span class="contact-icon">⊕</span> Hyderabad, India · Open to Relocation
+        </a>
+      </div>
+    </div>
+    <div class="about-text reveal" style="transition-delay:0.15s">
+      <p>I'm a <strong>B.Tech Computer Science graduate</strong> from Raghu Engineering College (CGPA 8.0) with hands-on experience in AI/ML engineering. Currently working as an <strong>AI/ML Intern at Visys Cloud Technologies</strong>, where I build production RAG systems and AI-driven features.</p>
+      <p>My stack spans the full AI development lifecycle — from <strong>data preprocessing and model training</strong> to <strong>FastAPI deployments and LLM integrations</strong>. I've built chatbots with 80%+ cache hit rates, ATS systems with semantic ranking, and ML ensembles achieving 81% accuracy.</p>
+      <p>I care deeply about building AI systems that are <strong>grounded, reliable, and actually useful</strong> — not just demos. I'm actively seeking entry-level roles in AI/ML engineering and data science across India.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="skills-section">
+    <div class="skills-inner">
+      <div class="skills-header reveal">
+        <div>
+          <div class="section-label">// 02 Skills</div>
+          <h2 class="section-title">Technical Arsenal</h2>
+        </div>
+      </div>
+      <div class="skills-grid reveal" style="transition-delay:0.1s">
+        <div class="skill-card"><div class="skill-cat">Language</div><div class="skill-name">Python</div></div>
+        <div class="skill-card"><div class="skill-cat">Language</div><div class="skill-name">SQL</div></div>
+        <div class="skill-card"><div class="skill-cat">Gen AI</div><div class="skill-name">LangChain</div></div>
+        <div class="skill-card"><div class="skill-cat">Gen AI</div><div class="skill-name">RAG Pipelines</div></div>
+        <div class="skill-card"><div class="skill-cat">Gen AI</div><div class="skill-name">FAISS / ChromaDB</div></div>
+        <div class="skill-card"><div class="skill-cat">NLP</div><div class="skill-name">Hugging Face</div></div>
+        <div class="skill-card"><div class="skill-cat">NLP</div><div class="skill-name">SBERT / spaCy</div></div>
+        <div class="skill-card"><div class="skill-cat">NLP</div><div class="skill-name">Prompt Engineering</div></div>
+        <div class="skill-card"><div class="skill-cat">ML</div><div class="skill-name">Scikit-learn</div></div>
+        <div class="skill-card"><div class="skill-cat">ML</div><div class="skill-name">TensorFlow / PyTorch</div></div>
+        <div class="skill-card"><div class="skill-cat">CV</div><div class="skill-name">OpenCV / YOLO</div></div>
+        <div class="skill-card"><div class="skill-cat">CV</div><div class="skill-name">PaddleOCR</div></div>
+        <div class="skill-card"><div class="skill-cat">Backend</div><div class="skill-name">FastAPI / Flask</div></div>
+        <div class="skill-card"><div class="skill-cat">Backend</div><div class="skill-name">PostgreSQL</div></div>
+        <div class="skill-card"><div class="skill-cat">Tools</div><div class="skill-name">MLflow / Docker</div></div>
+        <div class="skill-card"><div class="skill-cat">Tools</div><div class="skill-name">Pandas / NumPy</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="experience">
+    <div class="reveal">
+      <div class="section-label">// 03 Experience</div>
+      <h2 class="section-title">Where I've worked</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal" style="transition-delay:0.1s">
+        <div class="tl-date">Feb 2026 — Present</div>
+        <div class="tl-content">
+          <div class="tl-company">Visys Cloud Technologies</div>
+          <div class="tl-role">AI/ML Intern</div>
+          <ul class="tl-bullets">
+            <li>Developed end-to-end ML projects from data preprocessing to deployment via FastAPI</li>
+            <li>Built a RAG-based Smart FAQ Assistant using FAISS for semantic retrieval with LLM-powered context-aware responses</li>
+            <li>Integrated MLflow for model tracking, version control, and performance monitoring across projects</li>
+            <li>Working on the RDVP website — applying AI/ML to support digital vehicle identity and customer interaction features</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item reveal" style="transition-delay:0.2s">
+        <div class="tl-date">Jun 2025 — Dec 2025</div>
+        <div class="tl-content">
+          <div class="tl-company">VCube Software Solutions</div>
+          <div class="tl-role">Data Science with AI Training &amp; Internship</div>
+          <ul class="tl-bullets">
+            <li>Completed 6-month intensive training covering Python, SQL, Statistics, ML, AI, Generative AI, and Deep Learning</li>
+            <li>Worked with real data — cleaning, EDA, and model-building using Pandas, NumPy, Scikit-learn, and Matplotlib</li>
+            <li>Ensured data integrity via structured validation pipelines; automated reporting workflows for analysis efficiency</li>
+            <li>Built ML model for synthetic personality prediction and fraud detection prototype — Top 10 at HackerRank</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="projects">
+    <div class="projects-inner">
+      <div class="reveal">
+        <div class="section-label">// 04 Projects</div>
+        <h2 class="section-title">Things I've built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" style="transition-delay:0.05s">
+          <div class="project-type">Gen AI · RAG</div>
+          <div class="project-name">RDVP Hybrid RAG Chatbot</div>
+          <div class="project-metric">80%+ Cache Hit Rate</div>
+          <p class="project-desc">Multi-layer RAG chatbot (cache → semantic cache → intent classifier → FAISS retrieval → LLM). Deployed with FastAPI + local LLM via Ollama, with a UI showing real-time response layers.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">FAISS</span>
+            <span class="tech-tag">SBERT</span>
+            <span class="tech-tag">Ollama</span>
+            <span class="tech-tag">PostgreSQL</span>
+          </div>
+          <a href="https://github.com/Manojbonthu/Hybrid_Rag_Chatbot" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+        <div class="project-card reveal" style="transition-delay:0.1s">
+          <div class="project-type">NLP · Backend</div>
+          <div class="project-name">AI-Powered ATS System</div>
+          <div class="project-metric">4-Tier Candidate Ranking</div>
+          <p class="project-desc">End-to-end resume screening system using SBERT semantic similarity and skill matching. Weighted scoring algorithm ranks candidates into 4 tiers for efficient HR shortlisting.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">spaCy</span>
+            <span class="tech-tag">SBERT</span>
+            <span class="tech-tag">pdfplumber</span>
+            <span class="tech-tag">PostgreSQL</span>
+          </div>
+          <a href="https://github.com/Manojbonthu/Application_Tracking_System" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+        <div class="project-card reveal" style="transition-delay:0.15s">
+          <div class="project-type">Machine Learning</div>
+          <div class="project-name">Diabetes Prediction (Fused ML)</div>
+          <div class="project-metric">81% Accuracy · 5-Fold CV</div>
+          <p class="project-desc">Ensemble voting classifier (SVM + Random Forest + KNN) with SMOTE class balancing and GridSearchCV optimization. Live deployment on Render.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">SVM</span>
+            <span class="tech-tag">Random Forest</span>
+            <span class="tech-tag">SMOTE</span>
+            <span class="tech-tag">Fuzzy Logic</span>
+          </div>
+          <a href="https://diabetes-prediction-app-w009.onrender.com/" target="_blank" class="project-link">Live Demo →</a>
+        </div>
+
+        <div class="project-card reveal" style="transition-delay:0.2s">
+          <div class="project-type">Gen AI · LangChain</div>
+          <div class="project-name">RetailIQ</div>
+          <div class="project-metric">LLM + RAG + NLP</div>
+          <p class="project-desc">Retail intelligence chatbot powered by LangChain + RAG with a Flask dashboard. Combines NLP, LLM, and structured analytics for retail data exploration.</p>
+          <div class="project-tech">
+            <span class="tech-tag">LangChain</span>
+            <span class="tech-tag">Flask</span>
+            <span class="tech-tag">RAG</span>
+            <span class="tech-tag">NLP</span>
+            <span class="tech-tag">LLM</span>
+          </div>
+          <a href="https://github.com/Manojbonthu/RetailIQ" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+        <div class="project-card reveal" style="transition-delay:0.25s">
+          <div class="project-type">Computer Vision</div>
+          <div class="project-name">Vehicle Odometer Reader</div>
+          <p class="project-desc">OpenCV + PaddleOCR + Ollama (Moondream VLM) pipeline that reads odometer values from vehicle photos. Combines classical CV with vision language models.</p>
+          <div class="project-tech">
+            <span class="tech-tag">OpenCV</span>
+            <span class="tech-tag">PaddleOCR</span>
+            <span class="tech-tag">Ollama</span>
+            <span class="tech-tag">Moondream</span>
+          </div>
+          <a href="https://github.com/Manojbonthu/odometer" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+        <div class="project-card reveal" style="transition-delay:0.3s">
+          <div class="project-type">Automation · API</div>
+          <div class="project-name">Gold Price Alert Bot</div>
+          <p class="project-desc">Web scraper that monitors gold prices in real-time and sends instant WhatsApp alerts via Twilio API when price thresholds are hit.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Web Scraping</span>
+            <span class="tech-tag">Twilio</span>
+            <span class="tech-tag">WhatsApp API</span>
+          </div>
+          <a href="https://github.com/Manojbonthu/GoldPrice_Fetching" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="education">
+    <div class="reveal">
+      <div class="section-label">// 05 Education</div>
+      <h2 class="section-title">Academic background</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal" style="transition-delay:0.05s">
+        <div class="edu-degree">B.Tech in Computer Science &amp; Engineering</div>
+        <div class="edu-school">Raghu Engineering College, Visakhapatnam</div>
+        <div class="edu-score">CGPA 8.0/10</div>
+        <div class="edu-year">Jul 2021 – May 2025</div>
+      </div>
+      <div class="edu-card reveal" style="transition-delay:0.1s">
+        <div class="edu-degree">Class 12 – Intermediate</div>
+        <div class="edu-school">Sri Chaitanya Junior College, Vijayawada</div>
+        <div class="edu-score">93%</div>
+        <div class="edu-year">Jun 2019 – Apr 2021</div>
+      </div>
+      <div class="edu-card reveal" style="transition-delay:0.15s">
+        <div class="edu-degree">Class 10 – SSC</div>
+        <div class="edu-school">Sree Bharathi School, Eluru</div>
+        <div class="edu-score">CGPA 9.5/10</div>
+        <div class="edu-year">Jun 2018 – May 2019</div>
+      </div>
+    </div>
+
+    <div class="reveal" style="transition-delay:0.2s; margin-top:4rem;">
+      <div class="section-label">// Certifications</div>
+      <div class="certs-row">
+        <div class="cert-pill">Python — Kaggle</div>
+        <div class="cert-pill">AI &amp; ML — IBM Skills Build &amp; Edunet</div>
+        <div class="cert-pill">AWS Cloud Architecting — AWS Academy</div>
+        <div class="cert-pill">DBMS — NPTEL</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-name">Manoj Bonthu</div>
+    <div class="footer-copy">© 2025 · Built by Manoj</div>
+    <div class="footer-social">
+      <!-- GitHub -->
+      <a href="https://github.com/Manojbonthu" target="_blank" title="GitHub">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+        </svg>
+      </a>
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/manoj-bonthu-/" target="_blank" title="LinkedIn">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+        </svg>
+      </a>
+      <!-- Email -->
+      <a href="mailto:bonthumanoj999@gmail.com" title="Email">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer quick message form using Formspree -->
+  <form id="footerForm" class="footer-query">
+    <span class="footer-query-label">Quick Message →</span>
+    <textarea name="message" class="footer-query-input" id="footerMessage" placeholder="Type your message..." style="flex: 1; min-width: 200px; resize: vertical; height: 40px;" required></textarea>
+    <button type="submit" class="footer-query-btn">Send</button>
+  </form>
+  <div id="successMessage" style="display: none; position: fixed; bottom: 20px; right: 20px; background: var(--accent2); color: var(--bg); padding: 1rem 1.5rem; border-radius: 8px; font-family: 'DM Mono', monospace; font-size: 0.9rem; z-index: 10000; animation: slideIn 0.3s ease;">
+    ✓ Message sent successfully!
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
